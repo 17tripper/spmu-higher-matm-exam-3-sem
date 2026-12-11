@@ -164,7 +164,54 @@ details {
 summary { cursor: pointer; font-weight: 650; }
 
 @media (max-width: 860px) {
-  .layout { grid-template-columns: 1fr; }
-  nav { border-right: 0; border-bottom: 1px solid var(--line); }
+  .top,
+  nav,
+  main {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .top { padding-top: 1rem; padding-bottom: 0.9rem; }
+
+  h1 { font-size: 1.35rem; }
+
   .top-row { flex-direction: column; }
+
+  .tools {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 0.7rem;
+  }
+
+  .search,
+  .search input,
+  .chips {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    min-width: 0;
+  }
+
+  nav {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+
+  .ticket { width: 100%; }
+
+  main {
+    max-width: none;
+    min-width: 0;
+    padding-top: 1rem;
+    padding-bottom: 2.5rem;
+  }
+
+  main p,
+  main li { overflow-wrap: anywhere; }
 }
