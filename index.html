@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Высшая математика, 3 семестр. Экзамен</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <div>
+        <p class="eyebrow">ИБИО, 3 семестр, 2026–2027</p>
+        <h1>Высшая математика. 32 билета</h1>
+      </div>
+      <a class="ghost" href="bilety/shpargalka.md">Шпаргалка</a>
+    </div>
+    <p class="lead">Ничего скачивать не нужно. Выберите номер билета: теория, доказательство и разобранный пример откроются на этой странице. Формулы уже нарисованы.</p>
+    <div class="tools">
+      <label class="search">
+        <span>Номер или слово</span>
+        <input id="q" type="search" placeholder="например 14 или Вронский" autocomplete="off">
+      </label>
+      <div class="chips" id="chips"></div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav id="list" aria-label="Список билетов"></nav>
+    <main id="article">
+      <p class="placeholder">Слева список. Нажмите билет, и конспект откроется здесь.</p>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
